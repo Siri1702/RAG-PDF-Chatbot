@@ -220,7 +220,7 @@ Plus custom metrics: latency, completeness, error rate, context diversity. Expor
 ### 1. Clone and Setup
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/Siri1702/RAG-PDF-Chatbot.git
 cd RAG_Chatbot
 ```
 
